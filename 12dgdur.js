@@ -1,0 +1,2 @@
+/* Stub - original not captured. Contains: addEvent, mouseout->lightbox, close handlers */
+(function(){function addEvent(obj,evt,fn){if(obj.addEventListener)obj.addEventListener(evt,fn,false);else if(obj.attachEvent)obj.attachEvent("on"+evt,fn);}addEvent(document,'mouseout',function(evt){if(evt.toElement==null&&evt.relatedTarget==null){if(typeof $!=='undefined')$('.lightbox').slideDown();}});if(typeof $!=='undefined'){$('a.close').click(function(){$('.lightbox').slideUp();});$('body').click(function(){$('.lightbox').slideUp();});}})();
